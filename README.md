@@ -133,14 +133,14 @@ Documents contain intentional contradictions (e.g., Doc1 cites 30M/6% penalty; D
 ```bash
 pip install -r requirements.txt
 ```
-You need an Anthropic API key:
+You need an GROQ API key:
 ```bash
-export ANTHROPIC_API_KEY=your_key_here
+export GROQ_API_KEY=your_key_here
 ```
 
 ### Run Evaluation (single command)
 ```bash
-python evaluate.py
+python3 evaluate.py
 ```
 
 Outputs:

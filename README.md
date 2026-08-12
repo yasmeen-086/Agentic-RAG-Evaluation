@@ -1,4 +1,4 @@
-# Agentic RAG System — AI Engineer Intern Assignment 3
+# Agentic RAG System 
 
 A production-quality Retrieval-Augmented Generation system with explicit query routing, grounded answer generation, and a runnable evaluation framework over 4 AI regulation documents.
 
